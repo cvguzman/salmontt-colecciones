@@ -3,6 +3,7 @@ package data;
 import model.Producto;
 
 import java.io.BufferedReader;
+import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.util.ArrayList;
@@ -18,9 +19,9 @@ public class GestorDatos {
         ClassLoader archivo = getClass().getClassLoader();
         try {
             // Se crea flujo de entrada de datos
-            InputStream lecturaDatos = archivo.getResourceAsStream("listado");
+            InputStream lecturaDatos = archivo.getResourceAsStream(listado);
             if (lecturaDatos == null) {
-                System.out.println("No se encontró el listado" + listado);
+                System.out.println("No se encontró el archivo: " + listado);
                 return lista;
             }
 
@@ -43,17 +44,20 @@ public class GestorDatos {
 
                     String nombreProducto = seccion[0].trim();
                     String areaProduccion = seccion[1].trim();
-                    String cantidadToneladaString = seccion[3].trim();
+                    String cantidadToneladaString = seccion[2].trim();
                     try {
+                        // Se transforma el tipo de dato int a string con el Integer.parseInt()
                         int cantidadTonelada = Integer.parseInt(cantidadToneladaString);
                         Producto producto = new Producto(nombreProducto, areaProduccion, cantidadTonelada);
                         lista.add(producto);
+
+                        // Se maneja el error con exception
                     } catch (Exception e) {
                         System.err.println("Se detectó un error en el programa");
                     }
 
                 }
-            } catch (NullPointerException e) {
+            } catch (NullPointerException | IOException e) {
                 System.err.println("Se detectó un error en el programa");
             }
             return lista;
