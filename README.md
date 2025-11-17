@@ -40,7 +40,7 @@ La empresa SALMONTT necesota cargar desde un archivolos centros de cultivo con s
 1. Clona el repositorio desde GitHub:
 
 ```bash
-git clone https://github.com/usuario/repositorio-evaluacion-final.git
+git clone https://github.com/cvguzman/salmontt-colecciones.git
 ```
 
 2. Abre el proyecto en IntelliJ IDEA.
@@ -54,7 +54,7 @@ git clone https://github.com/usuario/repositorio-evaluacion-final.git
 
 ---
 
-**Repositorio GitHub:** \[Pega aquí el enlace al repositorio]
+**Repositorio GitHub:** \[https://github.com/cvguzman/salmontt-colecciones]
 **Fecha de entrega:** \[17/11/2025]
 
 ---
