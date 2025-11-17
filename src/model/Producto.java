@@ -7,12 +7,14 @@ public class Producto {
 
     public  Producto() {}
 
+    // Se crea el constructor con parámetros
     public  Producto(String nombreProducto, String areaProduccion, int cantidadTonelada) {
         this.nombreProducto = nombreProducto;
         this.areaProduccion = areaProduccion;
         this.cantidadTonelada = cantidadTonelada;
     }
 
+    // Se crean los accesores
     public String getNombreProducto() {
         return nombreProducto;
     }
@@ -25,6 +27,7 @@ public class Producto {
         return cantidadTonelada;
     }
 
+    // Se crean los modificadores
     public void setNombreProducto(String nombreProducto) {
         this.nombreProducto = nombreProducto;
     }
@@ -37,6 +40,7 @@ public class Producto {
         this.cantidadTonelada = cantidadTonelada;
     }
 
+    // Creamos un toStrin() para acceder mas facilmente a la información
     public String toString() {
         return "Producto{"  +
                 "nombreProducto=' " + nombreProducto + '\'' +
